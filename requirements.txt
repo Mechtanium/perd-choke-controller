@@ -1,14 +1,5 @@
-# Core study: simulator, identification, controller, studies, tests, figures.
-numpy>=1.24,<3
-scipy>=1.10,<2
-pandas>=2.0,<4
-matplotlib>=3.7,<4
-
-# Interactive demo (app/) and HTTP service (service/).
-# Kept in this file rather than a second one because Streamlit Community Cloud
-# and Hugging Face Spaces both install from requirements.txt at the repo root.
-streamlit>=1.55,<2     # oldest release the demo and its tests are verified on
-altair>=5.4,<7         # interactive trend charts in the demo (also a Streamlit dependency)
-fastapi>=0.110,<1
-uvicorn[standard]>=0.27,<1
-pydantic>=2.6,<3
+# The workflow's own Python dependencies. The build installs perd-worker itself, so it is not listed here.
+# The original study, its web demo and its HTTP service need the larger set in docs/UPSTREAM_requirements.txt.
+numpy==2.4.1
+scipy==1.18.1
+pandas==3.1.2

@@ -1,0 +1,13 @@
+# PERD's build and Store settings for this workflow.
+# Guide: https://perd.app/docs/workflows/publishing/#compute-class-perdtoml
+
+[compute]
+# small is 2 vCPU and 8 GiB. The controller scores 451 candidate plans in about 1 ms per hour, and the simulator solves one root per hour. Measured on one core, the main operation simulate takes 2.8 s for the 140 hours of Scenario C with the first identification of the model included, and 0.2 s after it. Ten seeds take 2.2 s and 2,000 simulated hours 2.9 s. The worker peaks at 126 MB.
+class = "small"
+
+[workflow]
+summary = "Constrained model predictive control of the production choke of a simulated oil well, with a steady-state target optimiser, a PI and an operator benchmark, several noise seeds and model checks on a hackathon dataset."
+tags = ["production", "choke", "mpc", "model-predictive-control", "optimization", "control", "simulation"]
+category = "Production"
+license = "MIT"
+homepage = "https://github.com/rahulpaul-07/autonomous-choke-controller"
